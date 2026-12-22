@@ -1,0 +1,20 @@
+{
+  "name": "motrixsim",
+  "package": "motrixsim-core",
+  "version": "1.0.0",
+  "title": "مكتبة motrixsim للغة APL",
+  "description": "مكتبة motrixsim للغة APL. كلمات عربية للغة APL تلف حزمة motrixsim.",
+  "entry": "motrixsim_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "motrixsim-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "motrixsim"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-motrixsim"
+}
